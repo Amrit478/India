@@ -1,0 +1,19 @@
+# Example-only inventory, update after verification; NO passwords here.
+devices:
+  - name: HQ-R1
+    host: 10.10.99.1
+    device_type: cisco_ios
+    role: router
+  - name: HQ-SW1
+    host: 10.10.99.11
+    device_type: cisco_ios
+    role: switch
+  - name: HQ-SW2
+    host: 10.10.99.12
+    device_type: cisco_ios
+    role: switch
+vlans:
+  - {id: 10, name: IT, network: 10.10.10.0/24}
+  - {id: 20, name: HR, network: 10.10.20.0/24}
+  - {id: 30, name: FINANCE, network: 10.10.30.0/24}
+  - {id: 99, name: MGMT, network: 10.10.99.0/24}

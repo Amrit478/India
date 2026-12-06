@@ -1,0 +1,30 @@
+# Secrets / private device state
+.env
+.env.*
+!.env.example
+**/secrets.*
+**/*private*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/inventory/hosts.yml
+**/inventory/hosts.yaml
+**/vault*.yml
+**/vault*.yaml
+# Runtime / virtual images
+*.qcow2
+*.vmdk
+*.vdi
+*.iso
+*.bin
+*.image
+*.key
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+automation/backups/
+automation/generated/*.txt
